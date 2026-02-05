@@ -1,0 +1,13 @@
+
+{
+  "name": "icm-magazijn-shop",
+  "version": "1.0.0",
+  "description": "Interne Fluxys ICM Magazijn Shop voor stuklijsten",
+  "scripts": {
+    "start": "npx serve .",
+    "help": "echo 'Gebruik npx serve om de app lokaal te starten op poort 3000'"
+  },
+  "dependencies": {
+    "serve": "^14.2.3"
+  }
+}
